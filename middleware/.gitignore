@@ -1,0 +1,10 @@
+# Gradle build output
+.gradle/
+build/
+
+# IDE
+.idea/
+*.iml
+
+# Compiled classes (fora do build/)
+**/*.class

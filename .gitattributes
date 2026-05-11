@@ -1,0 +1,8 @@
+# Normaliza quebras de linha: LF no repositório, conversão automática no checkout
+* text=auto eol=lf
+
+# Gradle wrapper deve manter LF mesmo no Windows (execução em containers Linux)
+middleware/gradlew text eol=lf
+
+# Binários — sem conversão
+middleware/gradle/wrapper/gradle-wrapper.jar binary

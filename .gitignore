@@ -1,0 +1,20 @@
+# ── Secrets ───────────────────────────────────────────────────────────────────
+.env
+.env.local
+*.local
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── IDEs ──────────────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.iml
+
+# ── Gradle (middleware build artifacts) ───────────────────────────────────────
+middleware/.gradle/
+middleware/build/
+
+# ── Node (caso npm seja rodado na raiz por engano) ────────────────────────────
+node_modules/

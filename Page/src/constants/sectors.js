@@ -1,0 +1,18 @@
+export const SECTORS = {
+  'Tecnologia':    { bg: 'rgba(37,99,235,.14)',   text: '#60a5fa', border: 'rgba(37,99,235,.3)'   },
+  'Technology':    { bg: 'rgba(37,99,235,.14)',   text: '#60a5fa', border: 'rgba(37,99,235,.3)'   },
+  'Finanças':      { bg: 'rgba(139,92,246,.14)',  text: '#a78bfa', border: 'rgba(139,92,246,.3)'  },
+  'Finance':       { bg: 'rgba(139,92,246,.14)',  text: '#a78bfa', border: 'rgba(139,92,246,.3)'  },
+  'Saúde':         { bg: 'rgba(16,185,129,.14)',  text: '#34d399', border: 'rgba(16,185,129,.3)'  },
+  'Healthcare':    { bg: 'rgba(16,185,129,.14)',  text: '#34d399', border: 'rgba(16,185,129,.3)'  },
+  'Manufatura':    { bg: 'rgba(245,158,11,.14)',  text: '#fbbf24', border: 'rgba(245,158,11,.3)'  },
+  'Manufacturing': { bg: 'rgba(245,158,11,.14)',  text: '#fbbf24', border: 'rgba(245,158,11,.3)'  },
+  'Varejo':        { bg: 'rgba(236,72,153,.14)',  text: '#f472b6', border: 'rgba(236,72,153,.3)'  },
+  'Retail':        { bg: 'rgba(236,72,153,.14)',  text: '#f472b6', border: 'rgba(236,72,153,.3)'  },
+  'Educação':      { bg: 'rgba(20,184,166,.14)',  text: '#2dd4bf', border: 'rgba(20,184,166,.3)'  },
+  'Education':     { bg: 'rgba(20,184,166,.14)',  text: '#2dd4bf', border: 'rgba(20,184,166,.3)'  },
+  'Marketing':     { bg: 'rgba(6,182,212,.14)',   text: '#22d3ee', border: 'rgba(6,182,212,.3)'   },
+  'Imóveis':       { bg: 'rgba(249,115,22,.14)',  text: '#fb923c', border: 'rgba(249,115,22,.3)'  },
+  'Real Estate':   { bg: 'rgba(249,115,22,.14)',  text: '#fb923c', border: 'rgba(249,115,22,.3)'  },
+  'default':       { bg: 'rgba(107,114,128,.14)', text: '#9ca3af', border: 'rgba(107,114,128,.3)' },
+}

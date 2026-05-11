@@ -1,0 +1,18 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/${DB_NAME:leadflow}
+    username: ${DB_USER:leadflow}
+    password: ${DB_PASSWORD}
+    driver-class-name: org.postgresql.Driver
+
+server:
+  port: ${SERVER_PORT:8080}
+
+leadflow:
+  n8n:
+    webhook-url:   ${N8N_INTERNAL_WEBHOOK_URL}
+    webhook-token: ${N8N_WEBHOOK_TOKEN}
+
+logging:
+  level:
+    ai.leadflow: INFO
